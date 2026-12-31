@@ -10,6 +10,10 @@
   production daemon). Instead, resolve the exact PID with `pgrep -af` plus
   distinguishing context (cwd, port, env) and kill that PID only. Verify with
   `curl` health checks afterwards.
+- The same goes for containers: never `podman ps -q | xargs podman stop` (or
+  `docker stop $(docker ps -q)`). One Podman VM is shared by every project and
+  agent, so that stopped another project's Grafana stack. Run throwaway
+  containers with `--name` and stop only that name.
 - When working in a project that has a remote repository, unless specified otherwise, never write full system paths.
   Especially ones that contain the username. Paths should be relative to the project to allow
   for consistency when being used by others.
