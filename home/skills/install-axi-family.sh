@@ -43,8 +43,8 @@ installAxiPkg() {
   bash "$sync_script" "$npm_bin" "$pkg" "$skillName" "${skills_dir}/${skillName}"
 }
 
-installAxiPkg gh-axi 0.1.40 gh-axi
+installAxiPkg gh-axi 0.1.58 gh-axi
 installAxiPkg chrome-devtools-axi 0.1.46 chrome-devtools-axi
-installAxiPkg lavish-axi 0.1.88 lavish
+installAxiPkg lavish-axi 0.1.104 lavish
 installAxiPkg tasks-axi 0.2.6 tasks-axi
-installAxiPkg quota-axi 0.1.62 quota-axi
+installAxiPkg quota-axi 0.1.77 quota-axi

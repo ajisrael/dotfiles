@@ -368,8 +368,8 @@ in
     export PATH="${pkgs.nodejs}/bin:$PATH"
     installed="$( ("${pkgs.nodejs}/bin/npm" ls -g --depth=0 --json opencode-ai 2>/dev/null || true) \
       | "${pkgs.jq}/bin/jq" -r '.dependencies."opencode-ai".version // ""')"
-    if [ "$installed" != "1.19.0" ]; then
-      $DRY_RUN_CMD "${pkgs.nodejs}/bin/npm" install -g opencode-ai@1.19.0
+    if [ "$installed" != "1.19.6" ]; then
+      $DRY_RUN_CMD "${pkgs.nodejs}/bin/npm" install -g opencode-ai@1.19.6
     fi
   '';
 
